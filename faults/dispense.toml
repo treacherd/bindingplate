@@ -1,0 +1,5 @@
+# Row D's dispense fails at step 6 (dilution 4->5): D5 can't be trusted.
+[[fault]]
+kind = "dispense"
+step = 6
+channels = [3]

@@ -1,0 +1,9 @@
+row,design_id,stock_uM,volume_uL
+A,binder-001,10,200
+B,binder-002,10,200
+C,binder-003,10,200
+D,binder-004,10,200
+E,binder-005,10,200
+F,binder-006,10,200
+G,binder-007,10,200
+H,control-wt,10,200

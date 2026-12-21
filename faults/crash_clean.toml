@@ -1,0 +1,5 @@
+# The program stops cleanly between operations 40 and 41.
+[[fault]]
+kind = "crash"
+op = 41
+when = "before"

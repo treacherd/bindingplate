@@ -1,0 +1,6 @@
+# Channel C's tip pickup fails twice at step 5; the second spare tip goes on.
+[[fault]]
+kind = "pick_up"
+step = 5
+channels = [2]
+times = 1

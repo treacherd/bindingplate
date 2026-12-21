@@ -1,0 +1,12 @@
+# Row B: no liquid found at step 4, once (recovers). Row E: at step 7, every time (row stops).
+[[fault]]
+kind = "aspirate"
+step = 4
+channels = [1]
+times = 1
+
+[[fault]]
+kind = "aspirate"
+step = 7
+channels = [4]
+times = 5
